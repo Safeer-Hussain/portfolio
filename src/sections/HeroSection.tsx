@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Github, Linkedin, Award, ArrowUpRight } from 'lucide-react';
+import { ArrowRight, Github, Linkedin, Award, ArrowUpRight, Download } from 'lucide-react';
 import { HERO_DATA } from '../data/portfolioData';
 
 export const HeroSection: React.FC = () => {
@@ -41,6 +41,16 @@ export const HeroSection: React.FC = () => {
             <Github className="w-4 h-4" />
             <span>GitHub</span>
             <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
+          </a>
+
+          <a
+            href={`${import.meta.env.BASE_URL}Safeer-Hussain-CV.pdf`}
+            download="Safeer-Hussain-CV.pdf"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/80 text-slate-700 dark:text-slate-300 font-medium text-sm transition-all shadow-sm"
+          >
+            <Download className="w-4 h-4" />
+            <span>Download CV</span>
           </a>
         </div>
 
