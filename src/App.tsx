@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useTheme } from './hooks/useTheme';
+import { ScrollProgressBar } from './components/ScrollProgressBar';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { HeroSection } from './sections/HeroSection';
@@ -18,6 +19,9 @@ export const App: React.FC = () => {
 
   return (
     <div className={`min-h-screen ${theme === 'dark' ? 'dark bg-slate-950 text-slate-100' : 'light bg-white text-slate-900'} flex flex-col font-sans transition-colors duration-200 selection:bg-sky-500/20 selection:text-sky-300`}>
+      {/* Top Scroll Progress Indicator */}
+      <ScrollProgressBar />
+
       {/* 1. Top Navigation */}
       <Navbar theme={theme} toggleTheme={toggleTheme} />
 
